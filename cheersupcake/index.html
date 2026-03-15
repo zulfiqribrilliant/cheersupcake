@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cheersupcake | Premium Bakery & Cake</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-container">
+            
+            <div class="logo">
+                <a href="index.html">
+                    <img src="img/cheersupcake.png" alt="Cheersupcake Logo">
+                </a>
+            </div>
+
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#">Menu</a></li>
+                    <li><a href="#">Store</a></li>
+                    <li><a href="#">Promo</a></li>
+                    <li><a href="#">About Us</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-icons">
+                <a href="#"><i class="fas fa-search"></i></a>
+                <a href="#" class="cart-icon">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span id="cart-count">0</span>
+                </a>
+                <a href="#"><i class="fas fa-user"></i></a>
+            </div>
+
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="banner">
+            <div class="banner-text">
+                <h1>Sweetness in <br>Every Bite!</h1>
+                <p>Nikmati kelezatan kue premium buatan tangan dengan bahan terbaik hanya di Cheersupcake.</p>
+                <div class="app-buttons">
+                    <button class="btn-app"><i class="fab fa-apple"></i> App Store</button>
+                    <button class="btn-app"><i class="fab fa-google-play"></i> Play Store</button>
+                </div>
+            </div>
+            <div class="banner-image">
+                <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=600" alt="Banner Cake">
+            </div>
+        </div>
+    </section>
+
+    <main class="container">
+        <section class="shop-section">
+            <div class="section-title">
+                <h2>Shop By Categories</h2>
+                <div class="filter-container" id="filter-group">
+                    <button class="filter-btn active" data-category="all">All</button>
+                    <button class="filter-btn" data-category="Cakes">Cakes</button>
+                    <button class="filter-btn" data-category="Bread">Bread</button>
+                    <button class="filter-btn" data-category="Pastry">Pastry</button>
+                </div>
+            </div>
+
+            <div id="product-grid" class="product-grid">
+                </div>
+        </section>
+    </main>
+
+    <a href="#" class="whatsapp-float"><i class="fab fa-whatsapp"></i></a>
+
+    <script src="script.js"></script>
+</body>
+</html>
